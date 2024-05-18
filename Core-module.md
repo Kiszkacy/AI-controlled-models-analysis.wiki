@@ -1,4 +1,4 @@
-By "core module" we refer to the essential component of our project dedicated to training the agents. This module, crafted in Python, focuses on the critical task of model training, laying the foundation for the development of intelligent agents.
+By "**Core module**" we refer to the essential component of our project dedicated to training the agents. This module, crafted in Python, focuses on the critical task of model training, laying the foundation for the development of intelligent agents.
 
 ## Prerequisites
 
@@ -14,18 +14,16 @@ By "core module" we refer to the essential component of our project dedicated to
 pip install -Ur requirements.txt
 ```
 
-3. **Install Pre-commit Hooks:**
+3. **Install Pre-commit Hooks _(Developers only)_:**
 
 ```bash
 pre-commit install
 ```
 
+4. **Create Environment File:** Copy the provided `env.template` file and rename it to `.env` inside the `core` directory.
+5. **Set Configuration Values:** Edit the `.env` file and provide values for the configuration settings as prompted by the comments within the file. 
+Additional configuration options can be found in `settings.yaml` file.
+
 **Optional: GPU Acceleration**
 
 This project uses PyTorch. If you want to leverage GPU acceleration for faster processing, refer to the PyTorch installation instructions for your specific hardware setup: https://pytorch.org/get-started/locally/
-
-### Configuration
-
-1. **Create Environment File:** Copy the provided `env.template` file and rename it to `.env` in the `Core` directory.
-2. **Set Configuration Values:** Edit the `.env` file and provide values for the configuration settings as prompted by the comments within the file. 
-Additional configuration options can be found in `settings.yaml` file.
