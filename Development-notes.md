@@ -1,5 +1,8 @@
 This page offers universally useful tips and information beneficial to all developers involved in our project. For specific guidance tailored to the engine development, refer to the [Engine development notes page](https://github.com/Kiszkacy/AI-controlled-models-analysis/wiki/Engine-development-notes). Likewise, the [Core development notes page](https://github.com/Kiszkacy/AI-controlled-models-analysis/wiki/Core-development-notes) provides targeted insights for core module development.
 
+## IDE support
+Feel free to use any text editor for the entire project. However, when working on engine-related tasks, it's recommended to use editors like Visual Studio Code or JetBrains Rider. They offer plugins that ensure seamless integration with Godot.
+
 ## Project structure
 
 #### Naming conventions
