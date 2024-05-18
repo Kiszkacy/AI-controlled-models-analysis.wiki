@@ -1,8 +1,11 @@
 
 Our project utilizes the Godot Engine, a powerful and versatile open-source game engine. Below, you will find the necessary steps to set up your development environment and import the project.
 
-## Setup
+## Prerequisites
 
+* Godot 4.2.X with C# support (https://godotengine.org/download/)
+
+## Setup _(Developers only)_
 
 #### Configuring Godot with Your IDE
 If you are using Rider as your IDE for Godot, you will need to install two essential plugins:
