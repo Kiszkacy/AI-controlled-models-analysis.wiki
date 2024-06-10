@@ -36,3 +36,7 @@ Moreover, there are `[TestAfter]` and `[TestBefore]` attributes, each taking a l
 
 #### Additional tips
 It's highly recommended to create mock classes within these test files, and if some methods must run in a specific order, they should be defined chronologically from top to bottom in the file. Alternatively, you can create a second test file and use `[TestAfter]` or `[TestBefore]` attributes. Tests should follow the naming convention `<MethodNameBeingTested>_<ExpectedBehavior>`, for example: `SetValue_ShouldReturnCorrectValue`, and they should also adhere to the _**"given, when, then"**_ convention for clear organization and readability.
+
+
+## Godot editor formatting settings
+To ensure file indentation will not be affected by opening project directly in Godot, you should update Godot settings. Find Editor -> Editor Settings -> Text Editor -> Behavior -> Indent and change Type to Spaces.
