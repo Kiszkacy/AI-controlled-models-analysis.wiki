@@ -3,7 +3,7 @@ Our project utilizes the Godot Engine, a powerful and versatile open-source game
 
 ## Prerequisites
 
-* Godot 4.2.X with C# support (https://godotengine.org/download/)
+* Godot 4.3.X with C# support (https://godotengine.org/download/)
 
 ## Setup _(Developers only)_
 
